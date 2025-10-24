@@ -1,0 +1,3 @@
+/home/criss/biblioteca/build/CMakeFiles/Biblioteca.dir
+/home/criss/biblioteca/build/CMakeFiles/edit_cache.dir
+/home/criss/biblioteca/build/CMakeFiles/rebuild_cache.dir
